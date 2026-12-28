@@ -33,8 +33,8 @@ dialog:not([open]) { display: none !important; }
   padding: 1rem;
   font-size: 1rem;
   text-align: center;
-          border: 1px solid black;
-        border-radius: 90px;
+  /* border: 1px solid black;
+  border-radius: 90px; */
 }
 .experience-ux{
   padding: 1rem;
@@ -65,7 +65,7 @@ dialog:not([open]) { display: none !important; }
 #title{
   height: 100vh;
   /* background-color:#68C6B7; */
-  background-color:#ffde17;
+  background-color:#d8d4c9;
   color: white;
   padding: 3%  13% 3%;
   width: 100%;
@@ -136,14 +136,14 @@ h2{
 
 .h1-title {
   /* padding: 0 50% 0 0; */
-  color: white;
+  color: #d86b42;
   /* max-width: 80%; */
   font-weight: 900;
   text-align: left;
 }
 .p-title {
   /* padding: 0 50% 0 0; */
-  color: white;
+  color: black;
   max-width: 40%;
   font-weight: 400;
   text-align: left;
@@ -204,7 +204,7 @@ p{
   /* color:rgb(61, 60, 60); */
   font-size: 0.9rem;
   font-weight: normal;
-  color:white;
+  color:#d8d4c9;
   padding-top: 1rem;
   padding-bottom: 2rem;
   width: 10rem;
@@ -212,7 +212,7 @@ p{
 
 }
 .motion-webdesign{
-  color: white;
+  color: #edeae4;
 
 }
 
@@ -270,7 +270,7 @@ p{
 
 #websites{
   padding: 7% 10% 5% 10%;
-  background-color:#e88155;
+  background-color:#d86b42;
   color: white;
   text-align: center;
 }
@@ -282,7 +282,7 @@ p{
   /* line-height: 1.5; */
 }
 .motion-poster {
-  color: #1F6969;
+  color: #1f6969;
 }
 .posterp{
   color: rgb(39, 38, 38);
@@ -292,10 +292,10 @@ p{
 }
 
 #websites img.motion-image {
-  width: 90%;
+  width: 80%;
   margin-top: 50px;
   border-radius: 50%;
-  border: solid #1F6969 2px;
+  border: solid #d8d4c9 6px;
 }
 .web{
   width: 90%;
@@ -345,21 +345,21 @@ p{
 
 .motion-subtextbook {
   font-family: "Montserrat";
-  font-weight: 700;
-  font-size: 1.5rem;
-  line-height: 1.3;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 0.5;
   text-align: center;
-  color: white;
+  color:#d8d4c9;
 
 }
 
 .motion-subtextposter {
   font-family: "Montserrat";
-  font-weight: 700;
-  font-size: 1.5rem;
-  line-height: 1.3;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 0.5;
   text-align: center;
-  color: #1F6969;
+  color: #1f6969;
 
 }
 
@@ -402,15 +402,17 @@ p{
 #cta {
   padding: 7% 8%;
   text-align: center;
-  background-color:#1F6969;
-  color: white ;
+  background-color:#d8d4c9;
+  color: black ;
 }
 
 .cta-title{
       font-family: "Montserrat";
-      font-weight: 700;
+      /* font-weight: 700; */
       font-size: 2.5rem;
       line-height: 1.5;
+      color: #5b5959;
+      /* color: #d86b42; */
     }
 
     /* Footer section */
@@ -449,6 +451,7 @@ p{
       padding: 0.5rem 2rem;
       color: white;
       background-color: transparent;
+      color: #d86b42;
       /* color: white; */
     }
     .mybutton2{
@@ -459,7 +462,8 @@ p{
       margin-top: 2rem;
       font-size: 1.5rem;
       padding: 0.7rem 2rem;
-      /* color: white; */
+      background-color: #d86b42;
+      color: #d8d4c9;
     }
 
     /* dialog */
@@ -540,6 +544,7 @@ p{
       font-size: 1.7rem;
       padding: 0.5rem 2rem;
       margin-left:0.5rem;
+      color: #d86b42;
     }
 
 
@@ -591,7 +596,7 @@ p{
       .p-title {
         /* padding: 0 50% 0 0; */
         font-size: 2rem;
-        color: white;
+        color: black;
         max-width: 90%;
         font-weight: 400;
         margin: auto;
@@ -632,10 +637,14 @@ p{
         /* #book */
         .webdesign{
           font-size: 2rem;
-          color: white;
+          color:#d8d4c9;
           width: 20rem;
           margin: auto;
 
+        }
+
+        #websites img.motion-image {
+          border: solid #d8d4c9 30px;
         }
 
 
@@ -726,6 +735,7 @@ p{
       font-size: 1.7rem;
       padding: 0.5rem 2rem;
       margin-left: 0.5rem;
+      color: #d86b42;
     }
 
       .experience{
@@ -773,7 +783,7 @@ p{
       .p-title {
         /* padding: 0 50% 0 0; */
         font-size: 2rem;
-        color: white;
+        color: black;
         max-width: 90%;
         font-weight: 400;
         margin: auto;
@@ -816,10 +826,14 @@ p{
         /* #book */
         .webdesign{
           font-size: 2rem;
-          color: white;
+          color: #d8d4c9;
           width: 20rem;
           margin: auto;
 
+        }
+
+        #websites img.motion-image {
+          border: solid #d8d4c9 30px;
         }
 
 
