@@ -55,7 +55,7 @@ dialog:not([open]) { display: none !important; }
 
 .jsexamples{
    text-align: center;
-   color: #ffde17;
+   color: #f67680;
 }
 
 .btnsopra{
@@ -65,7 +65,7 @@ dialog:not([open]) { display: none !important; }
 #title{
   height: 100vh;
   /* background-color:#68C6B7; */
-  background-color:#e88155;
+  background-color:#ffde17;
   color: white;
   padding: 3%  13% 3%;
   width: 100%;
