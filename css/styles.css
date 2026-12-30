@@ -144,9 +144,9 @@ h2{
 .p-title {
   /* padding: 0 50% 0 0; */
   color: black;
-  max-width: 40%;
+  max-width: 39%;
   font-weight: 400;
-  text-align: left;
+  text-align: justify;
 }
 .title-image{
   margin-top: 1%;
